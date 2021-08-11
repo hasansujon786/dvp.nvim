@@ -1,1 +1,3 @@
 /plugin/reload.vim
+config.bat
+node_modules
